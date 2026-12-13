@@ -1,7 +1,7 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2026-12-08 12:52:49" Modified_Date="2026-12-10 10:00:02" Creator="Daniel" Comments="" ID="f3740c698c637ff3a84820474ff52fb4">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2026-12-08 12:52:49" Modified_Date="2026-12-13 15:50:50" Creator="Daniel" Comments="" ID="c9a02267f1fd77e9f0e52840b1f4aded">
   <Library_General_Settings>
     <Package_File_Name>TSC_lib_TSC_Pop_Up_GIF</Package_File_Name>
-    <Library_Version>1.1.0.2</Library_Version>
+    <Library_Version>1.1.0.6</Library_Version>
     <Auto_Increment_Version>false</Auto_Increment_Version>
     <Library_Source_Folder>..</Library_Source_Folder>
     <Library_Output_Folder>..\dist</Library_Output_Folder>
@@ -39,12 +39,12 @@ Developers can easily create and deploy great looking pop-ups for user instructi
       <Copyright>Copyright (c) 2026, Falcata Defense LLC</Copyright>
       <Packager>Daniel Coons</Packager>
       <URL>https://github.com/danielcoons/tsc-pop-up-gif</URL>
-      <Release_Notes>v1.0.1
--updated path on example vi for the sample GIFs
+      <Release_Notes>## [1.1.0] - 12.13.2026
+### Added
+- Added workflow to publish documentation to public site
 
-v1.0.0
--split from the TSC Pop-Up Library as an optional addon
--prepared for public release</Release_Notes>
+### Changed
+- Folder Structure updated</Release_Notes>
     </Description>
     <Destinations>
       <Toolkit_VIs>
@@ -55,7 +55,7 @@ v1.0.0
       <Examples>
         <LLB>false</LLB>
         <Preserve_Hierarchy>true</Preserve_Hierarchy>
-        <Path/>
+        <Path>&lt;application&gt;\examples\TSC\TSC Pop-Up</Path>
       </Examples>
       <Custom_Probes>
         <LLB>false</LLB>
@@ -131,6 +131,12 @@ v1.0.0
         <Additional_Destination>true</Additional_Destination>
         <Additional_Destination_Index>0</Additional_Destination_Index>
       </Destination_Overrides>
+      <Destination_Overrides>
+        <Path>Example/main--example pop-up gif.vi</Path>
+        <Destination>1</Destination>
+        <Additional_Destination>false</Additional_Destination>
+        <Additional_Destination_Index>0</Additional_Destination_Index>
+      </Destination_Overrides>
       <Password_Overrides>
         <Path>.</Path>
         <Password/>
@@ -141,9 +147,6 @@ v1.0.0
         <Namespace_Type>Prefix</Namespace_Type>
         <Namespace/>
       </Namespace_Overrides>
-      <Exclusions>
-        <Path>_vip</Path>
-      </Exclusions>
       <Exclusions>
         <Path>.gitignore</Path>
       </Exclusions>
@@ -161,6 +164,12 @@ v1.0.0
       </Exclusions>
       <Exclusions>
         <Path>src/tsc-pop-up-gif.lvproj</Path>
+      </Exclusions>
+      <Exclusions>
+        <Path>.cloudcode</Path>
+      </Exclusions>
+      <Exclusions>
+        <Path>dist</Path>
       </Exclusions>
       <Place_Folder_Contents>
         <Path/>
@@ -363,7 +372,7 @@ v1.0.0
         <Path>..\src\Custom\GIF - Input (String)\Display Input (String) Popup (GIF).vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>A52A0EA439B02EF67F26DC2FAC1ADC26</GUID>
+      <GUID>BA0D2EA5620295E97E84A19776DACDE0</GUID>
     </Functions_Palette_Data>
   </Library_Palette_Definition>
 </VI_Package_Builder_Settings>
