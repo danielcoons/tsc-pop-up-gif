@@ -17,8 +17,8 @@ jobs:
     timeout-minutes: 5
 
     env:
-      VIPB_PATH: 'build/.vipb'
-      VIPC_PATH: 'build/.vipc'
+      VIPB_PATH: 'build/TSC Pop-Up (GIF).vipb'
+      VIPC_PATH: 'build/TSC Pop-Up (GIF).vipc'
 
     steps:
       - name: Checkout source
